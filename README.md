@@ -107,7 +107,7 @@ I am also an active **competitive programmer** on [Toph.co](https://toph.co) and
 ## `> Contact`
 
 📧 **Email:** ifratmirdha@gmail.com  
-🌐 **Portfolio:** [ifratrahman06](https://github.com/ifratrahman06)  
+🌐 **Portfolio:** [ifratrahman06]([https://ifratrahman06.vercel.app])  
 📍 **Location:** Dhaka, Bangladesh  
 
 > *"Engineering software that is not only functionally powerful, but visually polished and intuitive to interact with."*
