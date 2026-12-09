@@ -1,5 +1,9 @@
 <div align="center">
 
+<a href="https://ifratrahman06.vercel.app/">
+  <img src="./dither-veil-portrait.gif" alt="Ifrat Rahman Hamim — Dither Veil Portrait" width="220" />
+</a>
+
 ```
 ╔══════════════════════════════════════════════════════╗
 ║  ifratrahman06@portfolio:~$  whoami                  ║
@@ -13,6 +17,7 @@
 
 **CSE Undergraduate · Software Developer · Robotics & Physical Computing Enthusiast · Creative Media Artist**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-ifratrahman06.vercel.app-164FE6?style=flat-square&logo=vercel&logoColor=white)](https://ifratrahman06.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://bd.linkedin.com/in/ifratrahman06)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ifratrahman06)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/ifratrahman06)
