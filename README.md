@@ -1,13 +1,13 @@
 <div align="center">
 
-<a href="https://ifratrahman06.vercel.app/">
+<a href="https://ifratrahman06.vercel.app/" target="_blank" rel="noopener noreferrer">
   <img src="./dither-reveal.gif" alt="Ifrat Rahman Hamim" width="220" />
 </a>
 
 <br />
 
-<a href="https://ifratrahman06.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=164FE6&center=true&vCenter=true&width=600&lines=Ifrat+Rahman+Hamim+(%40ifratrahman06);Software+Developer+%C2%B7+Robotics+Engineer;CUB+CSE+%C2%B7+Project+Showcase+Champion" alt="Typing SVG" />
+<a href="https://ifratrahman06.vercel.app/" target="_blank" rel="noopener noreferrer">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=164FE6&center=true&vCenter=true&width=600&lines=Ifrat+Rahman+Hamim+(%40ifratrahman06);Software+Developer+%C2%B7+Robotics+Engineer;CSE+Undergraduate+%C2%B7+Creative+Technologist" alt="Typing SVG" />
 </a>
 
 <br />
@@ -24,7 +24,7 @@
 
 <div align="center">
 
-### Tech Stack & Tools
+### Tech Stack & Coding Profiles
 
 [![Tech Stack](https://skillicons.dev/icons?i=c,cpp,js,ts,react,nextjs,tailwind,html,css,mongodb,git,github,arduino,vscode,ps,pr,ae)](https://ifratrahman06.vercel.app/#skills)
 
@@ -42,12 +42,12 @@
 
 ### Featured Work
 
-| | Project | Stack |
+| Logo | Project | Stack |
 |---|---|---|
-| 🏠 | **[Digital To-Let BD](https://digitaltoletbd.netlify.app/)** | `Next.js 15` `React 19` `MongoDB` `Cloudinary` |
-| 🗳️ | **[CivicCare Bangladesh](https://github.com/ifratrahman06/CivicCare-Bangladesh)** | `C++` `OOP` `File Ledger` |
-| 🤖 | **ANAYA Robot** *(CUB Showcase Champion)* | `Arduino` `NRF24L01+` `MPU-6500` `Ultrasonic` |
-| 🎓 | **[EduConnect BD](https://github.com/ifratrahman06/EduConnect-BD)** | `HTML5` `CSS3` `UI/UX` |
+| <img src="./logos/digital-tolet-bd.png" width="36" height="36" alt="Digital To-Let BD" /> | **[Digital To-Let BD](https://digitaltoletbd.netlify.app/)** | `Next.js 15` `React 19` `MongoDB` `Cloudinary` |
+| <img src="./logos/civiccare-bd.png" width="36" height="36" alt="CivicCare Bangladesh" /> | **[CivicCare Bangladesh](https://github.com/ifratrahman06/CivicCare-Bangladesh)** | `C++` `OOP` `File Ledger` |
+| <img src="./logos/anya-logo.jpg" width="36" height="36" alt="ANAYA Robot" /> | **[ANAYA Companion Robot](https://ifratrahman06.vercel.app/#robotics)** | `Arduino` `NRF24L01+` `MPU-6500` `Ultrasonic` |
+| <img src="./logos/educonnect-bd.jpg" width="36" height="36" alt="EduConnect BD" /> | **[EduConnect BD](https://github.com/ifratrahman06/EduConnect-BD)** | `HTML5` `CSS3` `UI/UX` |
 | 📚 | **[গল্পে গল্পে DSA](https://ifratrahman06.vercel.app/dsa-book)** | `84 Pages` `27 Chapters` `Bengali` |
 
 ---
