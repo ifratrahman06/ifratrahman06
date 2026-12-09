@@ -43,22 +43,25 @@ I am also an active **competitive programmer** on [Toph.co](https://toph.co) and
 
 ---
 
-## `> Tech Stack`
+## `> Tech Stack & Coding Profiles`
 
-### 💻 Software & Web
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<div align="center">
+
+[![Tech Stack](https://skillicons.dev/icons?i=c,cpp,js,ts,react,nextjs,tailwind,html,css,mongodb,git,github,arduino,ps,pr,ae)](https://ifratrahman06.vercel.app/#skills)
+
+<br />
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ifratrahman06/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/ifratrahman06)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/ifratrahman06)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/ifratrahman06)
+[![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)](https://ifratrahman06.vercel.app/#creative)
+
+</div>
 
 ### 🤖 Robotics & Hardware
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-`NRF24L01+` · `MPU-6500 IMU` · `L298N Motor Driver` · `HC-SR04 Ultrasonic` · `IR Arrays` · `Servo Gimbal`
+`NRF24L01+` · `MPU-6500 IMU` · `L298N Motor Driver` · `HC-SR04 Ultrasonic` · `Servo Gimbal` · `PCB & Electrical Circuits`
 
 ---
 
@@ -76,7 +79,8 @@ I am also an active **competitive programmer** on [Toph.co](https://toph.co) and
 
 ## `> Achievements & Activities`
 
-- 🏆 **REACT 2026 National Robotics Competition** — Competed in high-speed LFR arena trials at Southeast University
+- 🏆 **Champion — CUB Project Showcase 2026** — 1st Place with **ANAYA** companion robot (Team CircuitSmith)
+- 🤖 **REACT 2026 National Robotics Competition** — Project Show category showcasing ANAYA at Southeast University
 - 🤖 **ANAYA Dual-Mode Robotics** — Full hardware design: NRF24L01+ RF, MPU-6500 IMU tilt, 2-DoF servo, HC-SR04
 - 💡 **Competitive Programmer** — Participated in Kick Off Programming Contests on Toph.co
 - 📖 **DSA Author** — *Mojar Chhole DSA*, *Mojar Chhole DSA Comic v1 & v2*, *Gollpe Gollpe DSA*
@@ -112,7 +116,7 @@ I am also an active **competitive programmer** on [Toph.co](https://toph.co) and
 ## `> Contact`
 
 📧 **Email:** ifratmirdha@gmail.com  
-🌐 **Portfolio:** [ifratrahman06]((https://ifratrahman06.vercel.app/))  
+🌐 **Portfolio:** [ifratrahman06.vercel.app](https://ifratrahman06.vercel.app/)  
 📍 **Location:** Dhaka, Bangladesh  
 
 > *"Engineering software that is not only functionally powerful, but visually polished and intuitive to interact with."*
