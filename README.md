@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://ifratrahman06.vercel.app/">
-  <img src="./dither-veil-portrait.gif" alt="Ifrat Rahman Hamim — Dither Veil Portrait" width="220" />
+  <img src="./dither-portrait.png" alt="Ifrat Rahman Hamim — Dither Veil Portrait" width="220" />
 </a>
 
 ```
