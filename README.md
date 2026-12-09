@@ -44,11 +44,11 @@
 
 | Logo | Project | Stack |
 |---|---|---|
-| <img src="./logos/digital-tolet-bd.png" width="36" height="36" alt="Digital To-Let BD" /> | **[Digital To-Let BD](https://digitaltoletbd.netlify.app/)** | `Next.js 15` `React 19` `MongoDB` `Cloudinary` |
-| <img src="./logos/civiccare-bd.png" width="36" height="36" alt="CivicCare Bangladesh" /> | **[CivicCare Bangladesh](https://github.com/ifratrahman06/CivicCare-Bangladesh)** | `C++` `OOP` `File Ledger` |
-| <img src="./logos/anya-logo.jpg" width="36" height="36" alt="ANAYA Robot" /> | **[ANAYA Companion Robot](https://ifratrahman06.vercel.app/#robotics)** | `Arduino` `NRF24L01+` `MPU-6500` `Ultrasonic` |
-| <img src="./logos/educonnect-bd.jpg" width="36" height="36" alt="EduConnect BD" /> | **[EduConnect BD](https://github.com/ifratrahman06/EduConnect-BD)** | `HTML5` `CSS3` `UI/UX` |
-| 📚 | **[গল্পে গল্পে DSA](https://ifratrahman06.vercel.app/dsa-book)** | `84 Pages` `27 Chapters` `Bengali` |
+| <img src="./logos/digital-tolet-bd.png" width="40" height="40" alt="Digital To-Let BD" /> | **[Digital To-Let BD](https://digitaltoletbd.netlify.app/)** | `Next.js 15` `React 19` `MongoDB` `Cloudinary` |
+| <img src="./logos/civiccare-bd.png" width="40" height="40" alt="CivicCare Bangladesh" /> | **[CivicCare Bangladesh](https://github.com/ifratrahman06/CivicCare-Bangladesh)** | `C++` `OOP` `File Ledger` |
+| <img src="./logos/anya-logo.png" width="40" height="40" alt="ANAYA Robot" /> | **[ANAYA Companion Robot](https://ifratrahman06.vercel.app/#robotics)** | `Arduino` `NRF24L01+` `MPU-6500` `Ultrasonic` |
+| <img src="./logos/educonnect-bd.png" width="40" height="40" alt="EduConnect BD" /> | **[EduConnect BD](https://github.com/ifratrahman06/EduConnect-BD)** | `HTML5` `CSS3` `UI/UX` |
+| <img src="./logos/dsa-book.png" width="40" height="40" alt="গল্পে গল্পে DSA" /> | **[গল্পে গল্পে DSA](https://ifratrahman06.vercel.app/dsa-book)** | `84 Pages` `27 Chapters` `Bengali` |
 
 ---
 
@@ -58,11 +58,14 @@
 
 <br />
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ifratrahman06&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ifratrahman06&layout=compact&theme=tokyonight&hide_border=true)
+![Profile Details & Activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ifratrahman06&theme=tokyonight)
 
 <br />
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ifratrahman06&theme=tokyo-night&hide_border=true)](https://ifratrahman06.vercel.app/)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ifratrahman06&theme=tokyonight)
+
+<br />
+
+[![Contribution Graph](https://ghchart.rshah.org/164FE6/ifratrahman06)](https://ifratrahman06.vercel.app/)
 
 </div>
